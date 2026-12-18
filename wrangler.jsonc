@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "matab",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-18",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [ { "binding": "DB", "database_name": "matab-db", "database_id": "a217f3b8-6195-4d6c-83fe-f3b48fd7cf84" } ]
+}
